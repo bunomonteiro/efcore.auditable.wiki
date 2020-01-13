@@ -24,7 +24,8 @@
     }
 > If you prefer, you can decorate the entity class instead of the DbSet
 
-# That's it!
+That's it!
+
 Now whenever you call the **SaveChanges()** or **SaveChangesAsync()** your decorated DbSets or entity classes will be audited.
 
     using(ChinookContext context = new ChinookContext())
